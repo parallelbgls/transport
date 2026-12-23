@@ -61,3 +61,23 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+
+###############################################################################
+# Vendor assets fetched by libman/cdnjs must stay byte-for-byte reproducible.
+# Without -text, `* text=auto` + core.autocrlf=true make git expect CRLF on
+# checkout while the blobs/worktree are LF, so these 8 files show a permanent
+# phantom ' M' (git status says modified, git diff says zero content change).
+# Adjudicated 2026-10-14: never 'fix' them with checkout/renormalize -- that
+# would rewrite LF to CRLF and create a REAL diff. Silence the attribute instead.
+###############################################################################
+samples/Legacy/*/wwwroot/lib/** -text
+
+###############################################################################
+# Docs site Markdown: keep LF in the repository and working tree on all platforms.
+# (非站点文档如 adr/agents/evidence/ticket-ledger 不受此规则影响。)
+###############################################################################
+docs/index.md text eol=lf
+docs/guides/** text eol=lf
+docs/learn/** text eol=lf
+docs/quickstart/** text eol=lf
+docs/reference/** text eol=lf
