@@ -1,0 +1,15 @@
+Transport 品牌 logo 资产
+======================
+
+来源：image/logo/brand/transport/（logo-spec.json 为唯一数值源；使用规则见该目录 README.md §5）
+本目录是各仓 README 与文档站点的引用副本，修改 logo 请先改母版再整体覆盖，勿只改本目录。
+
+文件：
+  transport-logo-horizontal.svg            横版·彩色（浅底，README / 文档首页）
+  transport-logo-horizontal-reversed.svg   横版·单色白（深底 / 深色主题）
+  transport-icon.svg                       图标·彩色（>= 40 px）
+  transport-icon-reversed.svg              图标·单色白（深色页头 theme.logo）
+  transport-icon-small.svg                 小尺寸图标（<= 32 px）
+  favicon.png                              站点 favicon（32 px，取自小尺寸变体）
+
+规则：不重描 / 不改色 / 不拉伸 / 不旋转 / 不加滤镜或投影；深底用 -reversed，彩色版不压深底。

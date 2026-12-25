@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/images/transport-logo-horizontal-reversed.svg">
+    <img src="docs/assets/images/transport-logo-horizontal.svg" alt="Transport" width="380">
+  </picture>
+</p>
+
 # Transport
 
 **English** | [简体中文](README.zh-CN.md)
