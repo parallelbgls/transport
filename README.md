@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/images/transport-logo-horizontal-reversed.svg">
-    <img src="docs/assets/images/transport-logo-horizontal.svg" alt="Transport" width="380">
+    <source media="(prefers-color-scheme: dark)" srcset="https://parallelbgls.github.io/transport/assets/images/transport-logo-horizontal-reversed.svg">
+    <img src="https://parallelbgls.github.io/transport/assets/images/transport-logo-horizontal.svg" alt="Transport" width="380">
   </picture>
 </p>
 
